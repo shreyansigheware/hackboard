@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T13:17:38+00:00",
+  "last_updated": "2026-12-10T15:44:11+00:00",
   "note": "Real, verified events only. Every row keeps a source_url.",
   "events": [
     {
@@ -30,7 +30,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -61,7 +61,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-09-06",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -92,7 +92,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-09-06",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -123,7 +123,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-09-06",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -154,39 +154,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-09",
-      "locked": false
-    },
-    {
-      "id": "safespace-hacks-judges-needed-2026-10",
-      "name": "SafeSpace Hacks - Judges Needed",
-      "organiser": {
-        "name": "SafeSpace",
-        "type": "company"
-      },
-      "scope": "global",
-      "mode": "online",
-      "themes": [
-        "cybersecurity",
-        "sustainability"
-      ],
-      "starts": "2026-10-17",
-      "ends": "2026-12-09",
-      "registration_closes": null,
-      "prize": {
-        "amount": 280,
-        "currency": "USD"
-      },
-      "team": {
-        "min": 1,
-        "max": null
-      },
-      "eligibility": "open",
-      "url": "https://safespace-hacks.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -217,7 +185,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -248,7 +216,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -280,7 +248,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -311,38 +279,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "locked": false
-    },
-    {
-      "id": "build-your-first-ai-app-2026-10",
-      "name": "Build Your First AI App",
-      "organiser": {
-        "name": "Yasir Insights",
-        "type": "company"
-      },
-      "scope": "global",
-      "mode": "online",
-      "themes": [
-        "ai"
-      ],
-      "starts": "2026-10-27",
-      "ends": "2026-12-09",
-      "registration_closes": null,
-      "prize": {
-        "amount": 0,
-        "currency": "USD"
-      },
-      "team": {
-        "min": 1,
-        "max": null
-      },
-      "eligibility": "open",
-      "url": "https://build-your-first-ai-app.devpost.com/",
-      "source": "devpost",
-      "source_url": "https://devpost.com/hackathons",
-      "first_seen": "2026-10-28",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -373,7 +310,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -405,7 +342,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-11-01",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -437,7 +374,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -468,7 +405,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -501,7 +438,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -532,7 +469,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -563,7 +500,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -595,7 +532,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -627,7 +564,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -658,7 +595,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -690,7 +627,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -721,7 +658,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -753,7 +690,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -784,7 +721,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -816,7 +753,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -847,7 +784,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -878,7 +815,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -909,7 +846,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -940,7 +877,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -971,7 +908,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -1002,7 +939,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -1018,7 +955,7 @@
         "fintech"
       ],
       "starts": "2026-11-19",
-      "ends": "2026-12-09",
+      "ends": "2026-12-11",
       "registration_closes": null,
       "prize": {
         "amount": 0,
@@ -1033,7 +970,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -1064,7 +1001,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -1095,7 +1032,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -1126,7 +1063,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -1157,7 +1094,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -1188,7 +1125,7 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -1219,38 +1156,39 @@
       "source": "devpost",
       "source_url": "https://devpost.com/hackathons",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
-      "id": "agentic-ai-hackathon-2026-2026-12",
-      "name": "Agentic AI Hackathon 2026",
+      "id": "agentra-2k26-2026-12",
+      "name": "AGENTRA 2K26",
       "organiser": {
-        "name": "Proton Solutions",
+        "name": "Innovation Hacks",
         "type": "company"
       },
-      "scope": "india",
+      "scope": "global",
       "mode": "online",
       "themes": [
-        "ai"
+        "ai",
+        "other"
       ],
-      "starts": null,
-      "ends": null,
-      "registration_closes": "2026-12-10",
+      "starts": "2026-12-04",
+      "ends": "2027-02-12",
+      "registration_closes": null,
       "prize": {
-        "amount": 80000,
-        "currency": "INR"
+        "amount": 0,
+        "currency": "USD"
       },
       "team": {
         "min": 1,
-        "max": 2
+        "max": null
       },
       "eligibility": "open",
-      "url": "https://unstop.com/hackathons/agentic-ai-hackathon-2026-proton-solutions-1828890",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons",
-      "first_seen": "2026-11-26",
-      "last_seen": "2026-12-09",
+      "url": "https://agentra-2k26.devpost.com/",
+      "source": "devpost",
+      "source_url": "https://devpost.com/hackathons",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -1278,69 +1216,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-09",
-      "locked": false
-    },
-    {
-      "id": "cpp-competitive-programming-potpourri-2026-12",
-      "name": "CPP - Competitive Programming Potpourri",
-      "organiser": {
-        "name": "Indian Institute of Technology (IIT), Madras",
-        "type": "university"
-      },
-      "scope": "city",
-      "mode": "in-person",
-      "themes": [
-        "ai"
-      ],
-      "starts": null,
-      "ends": null,
-      "registration_closes": "2026-12-10",
-      "prize": {
-        "amount": 25000,
-        "currency": "INR"
-      },
-      "team": {
-        "min": 1,
-        "max": 1
-      },
-      "eligibility": "students",
-      "url": "https://unstop.com/hackathons/cpp-competitive-programming-potpourri-shaastra-2027-iit-madras-1782995",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons",
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-12-09",
-      "locked": false,
-      "city": "Chennai"
-    },
-    {
-      "id": "ctf-cicada-2026-2026-12",
-      "name": "CTF Cicada 2026",
-      "organiser": {
-        "name": "Birla Institute of Technology, Mesra, Ranchi",
-        "type": "university"
-      },
-      "scope": "india",
-      "mode": "online",
-      "themes": [
-        "cybersecurity",
-        "ai",
-        "open-source"
-      ],
-      "starts": null,
-      "ends": null,
-      "registration_closes": "2026-12-10",
-      "prize": null,
-      "team": {
-        "min": 1,
-        "max": 3
-      },
-      "eligibility": "students",
-      "url": "https://unstop.com/hackathons/ctf-cicada-2026-birla-institute-of-technology-mesra-ranchi-1814002",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons",
-      "first_seen": "2026-11-17",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -1369,7 +1245,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Bangalore"
     },
@@ -1398,7 +1274,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Jaipur"
     },
@@ -1430,7 +1306,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Kolkata"
     },
@@ -1462,40 +1338,9 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Pune"
-    },
-    {
-      "id": "vytron-26-hackathon-2026-12",
-      "name": "VYTRON'26 Hackathon",
-      "organiser": {
-        "name": "Droidecks",
-        "type": "company"
-      },
-      "scope": "india",
-      "mode": "online",
-      "themes": [
-        "ai"
-      ],
-      "starts": null,
-      "ends": null,
-      "registration_closes": "2026-12-10",
-      "prize": {
-        "amount": 100000,
-        "currency": "INR"
-      },
-      "team": {
-        "min": 2,
-        "max": 4
-      },
-      "eligibility": "students",
-      "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-09",
-      "locked": false
     },
     {
       "id": "codehive-open-tournament-2026-12",
@@ -1522,7 +1367,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -1553,7 +1398,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Kolkata"
     },
@@ -1586,7 +1431,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Nagpur"
     },
@@ -1618,7 +1463,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -1646,7 +1491,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -1677,7 +1522,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Kolkata"
     },
@@ -1709,7 +1554,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -1740,39 +1585,38 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
-      "id": "tauras-by-revat-crypto-trading-hackathon-prove-your-edge-the-2026-12",
-      "name": "Tauras by Revat: Crypto Trading Hackathon | Prove Your Edge, Then Trade It Live",
+      "id": "vytron-26-hackathon-2026-12",
+      "name": "VYTRON'26 Hackathon",
       "organiser": {
-        "name": "Revat Crypto Fund",
+        "name": "Droidecks",
         "type": "company"
       },
       "scope": "india",
       "mode": "online",
       "themes": [
-        "web3",
         "ai"
       ],
       "starts": null,
       "ends": null,
       "registration_closes": "2026-12-11",
       "prize": {
-        "amount": 750,
-        "currency": "USD"
+        "amount": 100000,
+        "currency": "INR"
       },
       "team": {
-        "min": 1,
-        "max": 3
+        "min": 2,
+        "max": 4
       },
-      "eligibility": "open",
-      "url": "https://unstop.com/hackathons/tauras-by-revat-crypto-trading-hackathon-prove-your-edge-then-trade-it-live-revat-crypto-fund-1820715",
+      "eligibility": "students",
+      "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
-      "first_seen": "2026-11-22",
-      "last_seen": "2026-12-09",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -1800,7 +1644,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -1832,7 +1676,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Jaipur"
     },
@@ -1865,7 +1709,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Pune"
     },
@@ -1894,7 +1738,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Bangalore"
     },
@@ -1926,7 +1770,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -1954,7 +1798,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -1982,7 +1826,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Mumbai"
     },
@@ -2011,7 +1855,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -2039,7 +1883,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Chennai"
     },
@@ -2071,7 +1915,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Nagpur"
     },
@@ -2100,7 +1944,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -2128,7 +1972,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -2156,7 +2000,39 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
+      "locked": false
+    },
+    {
+      "id": "tauras-by-revat-crypto-trading-hackathon-prove-your-edge-the-2026-12",
+      "name": "Tauras by Revat: Crypto Trading Hackathon | Prove Your Edge, Then Trade It Live",
+      "organiser": {
+        "name": "Revat Crypto Fund",
+        "type": "company"
+      },
+      "scope": "india",
+      "mode": "online",
+      "themes": [
+        "web3",
+        "ai"
+      ],
+      "starts": null,
+      "ends": null,
+      "registration_closes": "2026-12-14",
+      "prize": {
+        "amount": 750,
+        "currency": "USD"
+      },
+      "team": {
+        "min": 1,
+        "max": 3
+      },
+      "eligibility": "open",
+      "url": "https://unstop.com/hackathons/tauras-by-revat-crypto-trading-hackathon-prove-your-edge-then-trade-it-live-revat-crypto-fund-1820715",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons",
+      "first_seen": "2026-11-22",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -2184,41 +2060,8 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
-    },
-    {
-      "id": "defy-27-2026-12",
-      "name": "Defy'27",
-      "organiser": {
-        "name": "Vellore Institute of Technology (VIT), Chennai",
-        "type": "university"
-      },
-      "scope": "city",
-      "mode": "in-person",
-      "themes": [
-        "ai",
-        "fintech"
-      ],
-      "starts": null,
-      "ends": null,
-      "registration_closes": "2026-12-15",
-      "prize": {
-        "amount": 2000000,
-        "currency": "INR"
-      },
-      "team": {
-        "min": 4,
-        "max": 6
-      },
-      "eligibility": "students",
-      "url": "https://unstop.com/hackathons/defy27-vellore-institute-of-technology-vit-chennai-1806122",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons",
-      "first_seen": "2026-11-12",
-      "last_seen": "2026-12-09",
-      "locked": false,
-      "city": "Chennai"
     },
     {
       "id": "dunesday-2026-12",
@@ -2246,16 +2089,16 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Delhi NCR"
     },
     {
-      "id": "hacksmart-2-0-hackathon-2026-12",
-      "name": "Hacksmart 2.0 Hackathon",
+      "id": "hack-sangram-2026-12",
+      "name": "Hack Sangram",
       "organiser": {
-        "name": "Geek Room",
-        "type": "company"
+        "name": "Department of Information Technology, Jadavpur University",
+        "type": "university"
       },
       "scope": "city",
       "mode": "in-person",
@@ -2266,21 +2109,50 @@
       "ends": null,
       "registration_closes": "2026-12-15",
       "prize": {
-        "amount": 200000,
+        "amount": 5000,
         "currency": "INR"
       },
+      "team": {
+        "min": 2,
+        "max": 4
+      },
+      "eligibility": "students",
+      "url": "https://unstop.com/hackathons/hack-sangram-kernel-10-department-of-information-technology-jadavpur-university-1823424",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "locked": false,
+      "city": "Kolkata"
+    },
+    {
+      "id": "idc-think-wave-2026-2026-12",
+      "name": "IDC-THINK-WAVE 2026",
+      "organiser": {
+        "name": "Zeal College of Engineering and Research, Pune.",
+        "type": "university"
+      },
+      "scope": "city",
+      "mode": "in-person",
+      "themes": [
+        "ai"
+      ],
+      "starts": null,
+      "ends": null,
+      "registration_closes": "2026-12-15",
+      "prize": null,
       "team": {
         "min": 1,
         "max": 4
       },
-      "eligibility": "open",
-      "url": "https://unstop.com/hackathons/hacksmart-20-geek-room-1799091",
+      "eligibility": "students",
+      "url": "https://unstop.com/hackathons/idc-think-wave-2026-zeal-college-of-engineering-and-research-pune-1852026",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
-      "first_seen": "2026-11-18",
-      "last_seen": "2026-12-09",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
       "locked": false,
-      "city": "Delhi NCR"
+      "city": "Pune"
     },
     {
       "id": "inr-10-5-lakh-odisha-energy-innovation-hackathon-2027-govt-o-2026-12",
@@ -2310,7 +2182,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -2341,8 +2213,40 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
+    },
+    {
+      "id": "vishwanova-2-0-national-level-project-hackathon-2026-12",
+      "name": "VishwaNova 2.0 - National Level Project Hackathon",
+      "organiser": {
+        "name": "MIT World Peace University, Pune, Maharashtra",
+        "type": "university"
+      },
+      "scope": "city",
+      "mode": "in-person",
+      "themes": [
+        "ai"
+      ],
+      "starts": null,
+      "ends": null,
+      "registration_closes": "2026-12-15",
+      "prize": {
+        "amount": 80000,
+        "currency": "INR"
+      },
+      "team": {
+        "min": 1,
+        "max": 4
+      },
+      "eligibility": "students",
+      "url": "https://unstop.com/hackathons/vishwanova-20-mit-world-peace-university-pune-maharashtra-1830666",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
+      "locked": false,
+      "city": "Pune"
     },
     {
       "id": "zero-g-hacks-free-72-hour-online-3d-cad-slicer-hackathon-2026-12",
@@ -2369,7 +2273,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -2397,36 +2301,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-09",
-      "locked": false
-    },
-    {
-      "id": "ideathon-futurex-innovating-for-global-challenges-2026-12",
-      "name": "IDEATHON- FutureX: Innovating for Global Challenges",
-      "organiser": {
-        "name": "Skill2Career",
-        "type": "company"
-      },
-      "scope": "india",
-      "mode": "online",
-      "themes": [
-        "ai",
-        "sustainability"
-      ],
-      "starts": null,
-      "ends": null,
-      "registration_closes": "2026-12-16",
-      "prize": null,
-      "team": {
-        "min": 2,
-        "max": 4
-      },
-      "eligibility": "open",
-      "url": "https://unstop.com/hackathons/ideathon-futurex-innovating-for-global-challenges-skill2career-1803074",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons",
-      "first_seen": "2026-11-10",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -2457,7 +2332,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -2485,40 +2360,8 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
-    },
-    {
-      "id": "codesummit-3-0-national-level-coding-competition-2026-12",
-      "name": "Codesummit 3.0 \u2013 National Level Coding Competition",
-      "organiser": {
-        "name": "D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai",
-        "type": "university"
-      },
-      "scope": "city",
-      "mode": "in-person",
-      "themes": [
-        "ai"
-      ],
-      "starts": null,
-      "ends": null,
-      "registration_closes": "2026-12-17",
-      "prize": {
-        "amount": 25000,
-        "currency": "INR"
-      },
-      "team": {
-        "min": 1,
-        "max": 1
-      },
-      "eligibility": "students",
-      "url": "https://unstop.com/hackathons/codesummit-30-national-level-coding-competition-dy-patil-ramrao-adik-institute-of-technology-rait-navi-mumbai-1844897",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons",
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-09",
-      "locked": false,
-      "city": "Mumbai"
     },
     {
       "id": "the-frontier-2026-12",
@@ -2545,7 +2388,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -2573,7 +2416,35 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
+      "locked": false
+    },
+    {
+      "id": "klymb-ai-hackathon-2026-one-hackathon-two-ways-to-build-2026-12",
+      "name": "Klymb AI Hackathon 2026: One Hackathon, Two Ways to Build",
+      "organiser": {
+        "name": "klymb AI",
+        "type": "company"
+      },
+      "scope": "india",
+      "mode": "online",
+      "themes": [
+        "ai"
+      ],
+      "starts": null,
+      "ends": null,
+      "registration_closes": "2026-12-18",
+      "prize": null,
+      "team": {
+        "min": 1,
+        "max": 3
+      },
+      "eligibility": "students",
+      "url": "https://unstop.com/hackathons/klymb-ai-hackathon-2026-one-hackathon-two-ways-to-build-klymb-ai-1851398",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -2605,7 +2476,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Pune"
     },
@@ -2637,7 +2508,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Mumbai"
     },
@@ -2669,7 +2540,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -2697,7 +2568,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Bangalore"
     },
@@ -2729,7 +2600,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Indore"
     },
@@ -2758,7 +2629,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -2789,7 +2660,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -2817,7 +2688,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -2837,7 +2708,7 @@
       "registration_closes": "2026-12-20",
       "prize": null,
       "team": {
-        "min": 2,
+        "min": 1,
         "max": 4
       },
       "eligibility": "open",
@@ -2845,7 +2716,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -2876,7 +2747,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -2907,7 +2778,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Mumbai"
     },
@@ -2936,7 +2807,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -2967,7 +2838,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Bhopal"
     },
@@ -2999,7 +2870,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Mumbai"
     },
@@ -3028,7 +2899,35 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
+      "locked": false
+    },
+    {
+      "id": "digital-safety-hackathon-2026-sample-listing-2026-12",
+      "name": "Digital Safety Hackathon 2026 (Sample Listing)",
+      "organiser": {
+        "name": "Birla Institute of Technology & Science, Pilani Campus",
+        "type": "university"
+      },
+      "scope": "india",
+      "mode": "online",
+      "themes": [
+        "ai"
+      ],
+      "starts": null,
+      "ends": null,
+      "registration_closes": "2026-12-23",
+      "prize": null,
+      "team": {
+        "min": 2,
+        "max": 4
+      },
+      "eligibility": "students",
+      "url": "https://unstop.com/hackathons/digital-safety-hackathon-2026-sample-listing-bits-1852528",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -3056,7 +2955,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -3084,7 +2983,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Delhi NCR"
     },
@@ -3119,7 +3018,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Bangalore"
     },
@@ -3151,7 +3050,38 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
+      "locked": false
+    },
+    {
+      "id": "ai-agent-hackathon-2026-2026-12",
+      "name": "AI AGENT HACKATHON 2026",
+      "organiser": {
+        "name": "Cosmicraft Labs",
+        "type": "company"
+      },
+      "scope": "india",
+      "mode": "online",
+      "themes": [
+        "ai"
+      ],
+      "starts": null,
+      "ends": null,
+      "registration_closes": "2026-12-25",
+      "prize": {
+        "amount": 25000,
+        "currency": "INR"
+      },
+      "team": {
+        "min": 1,
+        "max": 4
+      },
+      "eligibility": "open",
+      "url": "https://unstop.com/hackathons/ai-agent-hackathon-2026-cosmicraft-labs-1852831",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -3182,7 +3112,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -3215,7 +3145,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Pune"
     },
@@ -3244,7 +3174,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -3272,7 +3202,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -3300,40 +3230,8 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
-    },
-    {
-      "id": "vishwanova-2-0-national-level-project-hackathon-2026-12",
-      "name": "VishwaNova 2.0 - National Level Project Hackathon",
-      "organiser": {
-        "name": "MIT World Peace University, Pune, Maharashtra",
-        "type": "university"
-      },
-      "scope": "city",
-      "mode": "in-person",
-      "themes": [
-        "ai"
-      ],
-      "starts": null,
-      "ends": null,
-      "registration_closes": "2026-12-25",
-      "prize": {
-        "amount": 80000,
-        "currency": "INR"
-      },
-      "team": {
-        "min": 2,
-        "max": 4
-      },
-      "eligibility": "students",
-      "url": "https://unstop.com/hackathons/vishwanova-20-mit-world-peace-university-pune-maharashtra-1830666",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "locked": false,
-      "city": "Pune"
     },
     {
       "id": "bulls-and-bears-the-finance-x-game-theory-competition-2026-12",
@@ -3361,7 +3259,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -3389,7 +3287,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -3417,7 +3315,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -3448,7 +3346,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Surat"
     },
@@ -3478,7 +3376,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Delhi NCR"
     },
@@ -3513,7 +3411,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Mumbai"
     },
@@ -3542,8 +3440,40 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
+    },
+    {
+      "id": "codesummit-3-0-national-level-coding-competition-2026-12",
+      "name": "Codesummit 3.0 \u2013 National Level Coding Competition",
+      "organiser": {
+        "name": "D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai",
+        "type": "university"
+      },
+      "scope": "city",
+      "mode": "in-person",
+      "themes": [
+        "ai"
+      ],
+      "starts": null,
+      "ends": null,
+      "registration_closes": "2026-12-27",
+      "prize": {
+        "amount": 25000,
+        "currency": "INR"
+      },
+      "team": {
+        "min": 1,
+        "max": 1
+      },
+      "eligibility": "students",
+      "url": "https://unstop.com/hackathons/codesummit-30-national-level-coding-competition-dy-patil-ramrao-adik-institute-of-technology-rait-navi-mumbai-1844897",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-10",
+      "locked": false,
+      "city": "Mumbai"
     },
     {
       "id": "buildwithbold-india-2026-national-hackathon-2026-12",
@@ -3570,7 +3500,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -3598,7 +3528,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -3629,7 +3559,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Bhopal"
     },
@@ -3661,7 +3591,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -3692,7 +3622,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Delhi NCR"
     },
@@ -3724,7 +3654,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -3755,7 +3685,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -3786,7 +3716,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -3817,7 +3747,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -3848,7 +3778,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -3879,7 +3809,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -3910,7 +3840,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -3941,7 +3871,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -3972,7 +3902,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -4003,7 +3933,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -4036,7 +3966,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -4068,7 +3998,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -4099,7 +4029,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -4130,72 +4060,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-09",
-      "locked": false,
-      "city": "Delhi NCR"
-    },
-    {
-      "id": "rabinjathon-prime-1-2026-12",
-      "name": "Rabinjathon: Prime 1",
-      "organiser": {
-        "name": "Rabinja Squad",
-        "type": "company"
-      },
-      "scope": "india",
-      "mode": "online",
-      "themes": [
-        "ai",
-        "hardware"
-      ],
-      "starts": null,
-      "ends": null,
-      "registration_closes": "2026-12-31",
-      "prize": {
-        "amount": 10000,
-        "currency": "INR"
-      },
-      "team": {
-        "min": 1,
-        "max": 4
-      },
-      "eligibility": "students",
-      "url": "https://unstop.com/hackathons/rabinjathon-prime-1-rabinja-squad-1761846",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons",
-      "first_seen": "2026-11-12",
-      "last_seen": "2026-12-09",
-      "locked": false
-    },
-    {
-      "id": "the-forge-2026-12",
-      "name": "The Forge",
-      "organiser": {
-        "name": "Hoollow",
-        "type": "company"
-      },
-      "scope": "city",
-      "mode": "in-person",
-      "themes": [
-        "ai",
-        "cybersecurity"
-      ],
-      "starts": null,
-      "ends": null,
-      "registration_closes": "2026-12-31",
-      "prize": {
-        "amount": 5000,
-        "currency": "INR"
-      },
-      "team": {
-        "min": 1,
-        "max": 5
-      },
-      "eligibility": "open",
-      "url": "https://unstop.com/hackathons/the-forge-hoollow-1787722",
-      "source": "unstop",
-      "source_url": "https://unstop.com/hackathons",
-      "first_seen": "2026-11-13",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Delhi NCR"
     },
@@ -4224,7 +4089,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -4252,7 +4117,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Chennai"
     },
@@ -4282,8 +4147,40 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
+    },
+    {
+      "id": "codeathon-27-innovate-build-transform-2027-01",
+      "name": "CODEATHON '27 \u2013 Innovate. Build. Transform.",
+      "organiser": {
+        "name": "Sri Eshwar College of Engineering (SECE)",
+        "type": "university"
+      },
+      "scope": "city",
+      "mode": "in-person",
+      "themes": [
+        "ai"
+      ],
+      "starts": null,
+      "ends": null,
+      "registration_closes": "2027-01-03",
+      "prize": {
+        "amount": 20000,
+        "currency": "INR"
+      },
+      "team": {
+        "min": 4,
+        "max": 6
+      },
+      "eligibility": "students",
+      "url": "https://unstop.com/hackathons/codeathon-27-innovate-build-transform-sri-eshwar-college-of-engineering-sece-1852523",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "locked": false,
+      "city": "Coimbatore"
     },
     {
       "id": "codathon-1-global-coding-contest-2027-01",
@@ -4313,7 +4210,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -4341,7 +4238,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Chennai"
     },
@@ -4373,7 +4270,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -4404,7 +4301,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -4435,7 +4332,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Jaipur"
     },
@@ -4464,7 +4361,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -4495,7 +4392,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -4523,7 +4420,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -4554,7 +4451,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Nagpur"
     },
@@ -4584,7 +4481,7 @@
       "source": "mlh",
       "source_url": "https://www.mlh.com/seasons/2027/events",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -4613,7 +4510,7 @@
       "source": "mlh",
       "source_url": "https://www.mlh.com/seasons/2027/events",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -4642,7 +4539,7 @@
       "source": "mlh",
       "source_url": "https://www.mlh.com/seasons/2027/events",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -4673,7 +4570,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Kolkata"
     },
@@ -4703,7 +4600,7 @@
       "source": "mlh",
       "source_url": "https://www.mlh.com/seasons/2027/events",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -4731,7 +4628,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -4762,7 +4659,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Delhi NCR"
     },
@@ -4791,7 +4688,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -4824,7 +4721,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Delhi NCR"
     },
@@ -4856,7 +4753,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Indore"
     },
@@ -4886,7 +4783,7 @@
       "source": "mlh",
       "source_url": "https://www.mlh.com/seasons/2027/events",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -4915,7 +4812,7 @@
       "source": "mlh",
       "source_url": "https://www.mlh.com/seasons/2027/events",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -4944,7 +4841,7 @@
       "source": "mlh",
       "source_url": "https://www.mlh.com/seasons/2027/events",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -4973,7 +4870,7 @@
       "source": "mlh",
       "source_url": "https://www.mlh.com/seasons/2027/events",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -5002,7 +4899,7 @@
       "source": "mlh",
       "source_url": "https://www.mlh.com/seasons/2027/events",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -5031,7 +4928,7 @@
       "source": "mlh",
       "source_url": "https://www.mlh.com/seasons/2027/events",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -5062,7 +4959,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -5091,7 +4988,7 @@
       "source": "mlh",
       "source_url": "https://www.mlh.com/seasons/2027/events",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -5120,7 +5017,7 @@
       "source": "mlh",
       "source_url": "https://www.mlh.com/seasons/2027/events",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -5148,7 +5045,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Chennai"
     },
@@ -5177,7 +5074,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Delhi NCR"
     },
@@ -5207,7 +5104,7 @@
       "source": "mlh",
       "source_url": "https://www.mlh.com/seasons/2027/events",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -5236,7 +5133,7 @@
       "source": "mlh",
       "source_url": "https://www.mlh.com/seasons/2027/events",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -5265,7 +5162,7 @@
       "source": "mlh",
       "source_url": "https://www.mlh.com/seasons/2027/events",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -5293,7 +5190,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Delhi NCR"
     },
@@ -5327,7 +5224,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Coimbatore"
     },
@@ -5357,7 +5254,7 @@
       "source": "mlh",
       "source_url": "https://www.mlh.com/seasons/2027/events",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -5386,7 +5283,7 @@
       "source": "mlh",
       "source_url": "https://www.mlh.com/seasons/2027/events",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -5415,7 +5312,7 @@
       "source": "mlh",
       "source_url": "https://www.mlh.com/seasons/2027/events",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -5444,7 +5341,7 @@
       "source": "mlh",
       "source_url": "https://www.mlh.com/seasons/2027/events",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -5473,7 +5370,7 @@
       "source": "mlh",
       "source_url": "https://www.mlh.com/seasons/2027/events",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -5502,7 +5399,7 @@
       "source": "mlh",
       "source_url": "https://www.mlh.com/seasons/2027/events",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -5531,7 +5428,64 @@
       "source": "mlh",
       "source_url": "https://www.mlh.com/seasons/2027/events",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
+      "locked": false
+    },
+    {
+      "id": "tamuhack-2027-2027-01",
+      "name": "TAMUhack 2027",
+      "organiser": {
+        "name": "Major League Hacking",
+        "type": "community"
+      },
+      "scope": "global",
+      "mode": "in-person",
+      "themes": [
+        "other"
+      ],
+      "starts": "2027-01-30",
+      "ends": "2027-01-31",
+      "registration_closes": null,
+      "prize": null,
+      "team": {
+        "min": 1,
+        "max": 4
+      },
+      "eligibility": "students",
+      "location": "College Station, TX",
+      "url": "https://th27.tamuhack.org/",
+      "source": "mlh",
+      "source_url": "https://www.mlh.com/seasons/2027/events",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "locked": false
+    },
+    {
+      "id": "aarambh-the-hr-hackathon-2027-01",
+      "name": "AARAMBH -The HR Hackathon",
+      "organiser": {
+        "name": "Mishuk Labs",
+        "type": "company"
+      },
+      "scope": "india",
+      "mode": "online",
+      "themes": [
+        "ai"
+      ],
+      "starts": null,
+      "ends": null,
+      "registration_closes": "2027-01-31",
+      "prize": null,
+      "team": {
+        "min": 1,
+        "max": 4
+      },
+      "eligibility": "open",
+      "url": "https://unstop.com/hackathons/aarambh-the-hr-hackathon-mishuk-labs-1853268",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -5561,7 +5515,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -5590,7 +5544,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -5621,8 +5575,40 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
+    },
+    {
+      "id": "genesis-6-2027-national-game-jam-hackathon-2027-02",
+      "name": "GENESIS 6 (2027) \u2013 National Game Jam & Hackathon",
+      "organiser": {
+        "name": "Army institute of technology,Pune",
+        "type": "university"
+      },
+      "scope": "city",
+      "mode": "in-person",
+      "themes": [
+        "ai"
+      ],
+      "starts": null,
+      "ends": null,
+      "registration_closes": "2027-02-01",
+      "prize": {
+        "amount": 17500,
+        "currency": "INR"
+      },
+      "team": {
+        "min": 1,
+        "max": 4
+      },
+      "eligibility": "students",
+      "url": "https://unstop.com/hackathons/genesis-6-army-institute-of-technologypune-1836681",
+      "source": "unstop",
+      "source_url": "https://unstop.com/hackathons",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "locked": false,
+      "city": "Pune"
     },
     {
       "id": "winter-of-code-social-2026-2027-02",
@@ -5649,36 +5635,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-09",
-      "locked": false
-    },
-    {
-      "id": "beachhack-season-8-2027-02",
-      "name": "BeachHack Season 8",
-      "organiser": {
-        "name": "Major League Hacking",
-        "type": "community"
-      },
-      "scope": "global",
-      "mode": "in-person",
-      "themes": [
-        "other"
-      ],
-      "starts": "2027-02-05",
-      "ends": "2027-02-07",
-      "registration_closes": null,
-      "prize": null,
-      "team": {
-        "min": 1,
-        "max": 4
-      },
-      "eligibility": "students",
-      "location": "Thrissur, Kerala",
-      "url": "https://www.beachhack.in/",
-      "source": "mlh",
-      "source_url": "https://www.mlh.com/seasons/2027/events",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -5707,7 +5664,7 @@
       "source": "mlh",
       "source_url": "https://www.mlh.com/seasons/2027/events",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     },
     {
@@ -5736,41 +5693,37 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false,
       "city": "Coimbatore"
     },
     {
-      "id": "genesis-6-2027-03",
-      "name": "GENESIS 6",
+      "id": "cryptic-hunt-2027-02",
+      "name": "Cryptic Hunt",
       "organiser": {
-        "name": "Army institute of technology,Pune",
+        "name": "Indian Institute of Technology (IIT), Jodhpur",
         "type": "university"
       },
-      "scope": "city",
-      "mode": "in-person",
+      "scope": "india",
+      "mode": "online",
       "themes": [
         "ai"
       ],
       "starts": null,
       "ends": null,
-      "registration_closes": "2027-03-06",
-      "prize": {
-        "amount": 17500,
-        "currency": "INR"
-      },
+      "registration_closes": "2027-02-20",
+      "prize": null,
       "team": {
         "min": 1,
         "max": 4
       },
-      "eligibility": "students",
-      "url": "https://unstop.com/hackathons/genesis-6-army-institute-of-technologypune-1836681",
+      "eligibility": "open",
+      "url": "https://unstop.com/hackathons/cryptic-hunt-prometeo-70-indian-institute-of-technology-iit-jodhpur-1853976",
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-09",
-      "locked": false,
-      "city": "Pune"
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "locked": false
     },
     {
       "id": "codex-buildathon-2026-2027-12",
@@ -5801,7 +5754,7 @@
       "source": "unstop",
       "source_url": "https://unstop.com/hackathons",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "locked": false
     }
   ]
